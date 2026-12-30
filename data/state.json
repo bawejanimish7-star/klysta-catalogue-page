@@ -1,7 +1,7 @@
 {
- "fingerprint": "00cc0f880342260c0096c1b5ccf414e70f87eee84a061b6287a9de4c6e2d1d17",
- "updated": "2026-12-30T09:38:31.631Z",
- "checked": "2026-12-30T09:38:31.631Z",
+ "fingerprint": "14d2a948e02008af38f7e8b348ed0713cb3d78c64ecdf032d34c0cf01bf22e96",
+ "updated": "2026-12-30T09:59:07.016Z",
+ "checked": "2026-12-30T09:59:07.017Z",
  "catalogues": {
   "10xeVnYkcF47xipg7G_YQFPYsEqAfXwf_": {
    "md5": "069a64a6c2deec64843053646679a556",
@@ -43,14 +43,6 @@
     "height": 600
    }
   },
-  "15r0jmn_e15u8eOmqS0SiRAXgvrPIpcDa": {
-   "md5": "77e1de7cc88527c399823c98ec493d1d",
-   "cover": {
-    "file": "15r0jmn_e15u8eOmqS0SiRAXgvrPIpcDa-8246c143.webp",
-    "width": 480,
-    "height": 189
-   }
-  },
   "16SL7D1N5spW61guHfhrRBzLPL4BgjeJo": {
    "md5": "27f94361d489351a8da42660d532e1d9",
    "cover": {
@@ -80,22 +72,6 @@
    "cover": {
     "file": "1A3owctkCXS0z2SzTlonrp_J6D1eon2PT-a558b0b6.webp",
     "width": 439,
-    "height": 600
-   }
-  },
-  "1B66FNtcAkQH7XgWicBGmCDxTq8sabeXx": {
-   "md5": "c79b5d85565b0de5d08e09979cbe0dd0",
-   "cover": {
-    "file": "1B66FNtcAkQH7XgWicBGmCDxTq8sabeXx-d580c9dd.webp",
-    "width": 417,
-    "height": 600
-   }
-  },
-  "1BPiKpT9AN-9vhIPrOW12Yt5C59zB1VRn": {
-   "md5": "430a4cbf4edefe9595ddaf6ea456dae0",
-   "cover": {
-    "file": "1BPiKpT9AN-9vhIPrOW12Yt5C59zB1VRn-e2292f70.webp",
-    "width": 419,
     "height": 600
    }
   },
