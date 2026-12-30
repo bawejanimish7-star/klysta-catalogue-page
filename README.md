@@ -1,6 +1,6 @@
 # Klysta catalogue page
 
-This page lists every catalogue PDF in our Google Drive folder and updates itself. It checks Drive about once an hour. You never need to edit anything here.
+This page lists every catalogue PDF in our Google Drive folder and updates itself. It checks Drive about every 30 minutes. You never need to edit anything here.
 
 ## Everyday jobs, all done in Google Drive
 
