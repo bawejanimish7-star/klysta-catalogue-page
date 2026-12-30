@@ -2,7 +2,7 @@ name: Update catalogue page
 
 on:
   schedule:
-    - cron: '17 * * * *' # every hour, at 17 minutes past
+    - cron: '17,47 * * * *' # every 30 minutes, at 17 and 47 minutes past
   workflow_dispatch:
     inputs:
       allow_big_removal:
@@ -55,7 +55,7 @@ jobs:
       - uses: actions/deploy-pages@v5
         id: deploy
         if: steps.build.outputs.changed == 'true' || github.event_name != 'schedule'
-      # Saved only after the page is live, so a failed publish is tried again next hour.
+      # Saved only after the page is live, so a failed publish is tried again at the next check.
       - name: Remember the covers
         run: |
           git add data
@@ -64,8 +64,8 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -qm 'Update catalogues'
           git push -q
-      # GitHub pauses the hourly timer after 60 days without a commit, so make an empty one after 45.
-      - name: Keep the hourly timer on
+      # GitHub pauses the timer after 60 days without a commit, so make an empty one after 45.
+      - name: Keep the timer on
         if: ${{ !cancelled() }}
         run: |
           age=$(( ($(date +%s) - $(git log -1 --format=%ct)) / 86400 ))
@@ -73,5 +73,5 @@ jobs:
           [ "$age" -lt 45 ] && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -q --allow-empty -m 'Keep the hourly timer on'
+          git commit -q --allow-empty -m 'Keep the timer on'
           git push -q
