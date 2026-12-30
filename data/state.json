@@ -1,7 +1,7 @@
 {
- "fingerprint": "00cc0f880342260c0096c1b5ccf414e70f87eee84a061b6287a9de4c6e2d1d17",
- "updated": "2026-12-30T09:29:37.622Z",
- "checked": "2026-12-30T09:29:37.622Z",
+ "fingerprint": "210f7e4bdc6aaec4ff9a646f00614d77681da854c898e2271a3263fc3038296d",
+ "updated": "2026-12-30T09:35:27.070Z",
+ "checked": "2026-12-30T09:35:27.071Z",
  "catalogues": {
   "10xeVnYkcF47xipg7G_YQFPYsEqAfXwf_": {
    "md5": "069a64a6c2deec64843053646679a556",
@@ -168,6 +168,14 @@
    "cover": {
     "file": "1_uLqG84TzGC4gI36t7MoBh1IzApii4hj-c91e8b43.webp",
     "width": 424,
+    "height": 600
+   }
+  },
+  "1a4jL7kU0qTsFqA6QjSOJdkPf6pH7Jx77": {
+   "md5": "c79b6ac33819921c2dd68ee1b80a5ffe",
+   "cover": {
+    "file": "1a4jL7kU0qTsFqA6QjSOJdkPf6pH7Jx77-04f95dba.webp",
+    "width": 480,
     "height": 600
    }
   },
