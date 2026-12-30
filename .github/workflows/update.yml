@@ -64,3 +64,14 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -qm 'Update catalogues'
           git push -q
+      # GitHub pauses the hourly timer after 60 days without a commit, so make an empty one after 45.
+      - name: Keep the hourly timer on
+        if: ${{ !cancelled() }}
+        run: |
+          age=$(( ($(date +%s) - $(git log -1 --format=%ct)) / 86400 ))
+          echo "Last change to the project: $age days ago"
+          [ "$age" -lt 45 ] && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -q --allow-empty -m 'Keep the hourly timer on'
+          git push -q
