@@ -43,7 +43,7 @@ export function renderPage({ sections, updated, siteUrl }) {
 ${read('page.css')}</style>
 </head>
 <body>
-<div class="in grid" id="top"><img src="logo.jpg" width="360" height="298" alt="Klysta"><p><b>Rajkamal Plywood India Pvt. Ltd.</b><br>Plywood, boards, laminates and decorative panels</p></div>
+<div class="in grid" id="top"><img src="logo.jpg?v=2" width="564" height="342" alt="Klysta"><p><b>Rajkamal Plywood India Pvt. Ltd.</b><br>Plywood, boards, laminates and decorative panels</p></div>
 <header><div class="in">
 <svg viewBox="0 0 569 400" preserveAspectRatio="none" aria-hidden="true">${bars}</svg>
 <h1>Product<br>catalogues</h1>
