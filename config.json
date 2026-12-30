@@ -1,0 +1,286 @@
+{
+ "sections": [
+  {
+   "id": "plywood",
+   "title": "Plywood, boards and WPC"
+  },
+  {
+   "id": "mdf",
+   "title": "MDF, HDHMR and particle board"
+  },
+  {
+   "id": "laminates",
+   "title": "Laminates"
+  },
+  {
+   "id": "acrylic",
+   "title": "Acrylic"
+  },
+  {
+   "id": "louvers",
+   "title": "Louvers and charcoal panels"
+  },
+  {
+   "id": "veneer",
+   "title": "Veneer and veneer panelling"
+  },
+  {
+   "id": "stone",
+   "title": "Stone veneer and PU stone"
+  },
+  {
+   "id": "alabaster",
+   "title": "Alabaster, backlit and polyacrylic"
+  }
+ ],
+ "folders": [
+  {
+   "hash": "20c2d6aa2fef19fe5f4b6468c0ba5966d62783b56feb3cffc5c660db11f34b08",
+   "section": "plywood"
+  },
+  {
+   "hash": "adcf590baa2ff5e5a9f08cac51b5c7503eb663ae9fe60786be7cb405d0d4d2b8",
+   "section": "mdf"
+  },
+  {
+   "hash": "0a11d33650f5049c107582167ba0e422b4fb0681ca7f4d75d28551f34bb686db",
+   "section": "mdf"
+  },
+  {
+   "hash": "f8b966506694d43465c0157321004feac223953b16c887b0e9af5ffdcd6b985e",
+   "section": "laminates"
+  },
+  {
+   "hash": "9ba0d40ade86b9c66f7b237e722369dc181158790375e10eb095c6db3d70ddae",
+   "section": "laminates"
+  },
+  {
+   "hash": "4856af2fc189a30a14840a0f5ed82787eac2f191fc7158e99ffca31042135635",
+   "section": "acrylic"
+  },
+  {
+   "hash": "20b48c3cf8a8aa210b2f1ee51999986c1cf44c9c942ebacde84f02f2b54b4815",
+   "section": "louvers"
+  },
+  {
+   "hash": "fbd14219cadb8ac82f3231ff575da3c93cdbea83a3f3a4518924f9d9df18f1f4",
+   "section": "veneer"
+  },
+  {
+   "hash": "dd5deb594c1a828bfb7eb1bc0ea00430b46f13cabbd9976367c856296f4b1796",
+   "section": "veneer"
+  },
+  {
+   "hash": "8ae6738d4b051534bcefe613b434dd92b65d7184a71aab4026806e3e634561cf",
+   "section": "stone"
+  },
+  {
+   "hash": "259e0a49d82ac33efd696058a3b941ddb627fc5b237c98cad3300b45ea47624a",
+   "section": "alabaster"
+  }
+ ],
+ "catalogues": [
+  {
+   "id": "185h4dDXNn4z1cBaMR4nZDPy7XkD-_KYf",
+   "driveName": "Plywood.pdf",
+   "title": "Plywood"
+  },
+  {
+   "id": "1HohYLOxOCnG_B4q0SoG4WcKb_uN5fiDT",
+   "driveName": "Klysta Birch Plywood.pdf",
+   "title": "Klysta Birch Plywood"
+  },
+  {
+   "id": "1go9EIzLB07dvf8_bszGuqrqX0jZcb4A7",
+   "driveName": "Flexi Plywood.pdf",
+   "title": "Flexi Plywood"
+  },
+  {
+   "id": "1EwWlPBX_ARs9X__uufgGE9b4X7EYWZp2",
+   "driveName": "Shuttering Plywood.pdf",
+   "title": "Shuttering Plywood"
+  },
+  {
+   "id": "1ZypMTrHsMDUxf39cllh1lxDDVuQsKOuQ",
+   "driveName": "Decorative board.pdf",
+   "title": "OSB and Finger Joint Board"
+  },
+  {
+   "id": "1c4MzerwC3xgGWrCuxCzyQqOBCY60BZOF",
+   "driveName": "PVC Foam Board.pdf",
+   "title": "PVC Foam Board"
+  },
+  {
+   "id": "1_uLqG84TzGC4gI36t7MoBh1IzApii4hj",
+   "driveName": "Klysta_WPC_Jali_Grill_Specifications.pdf",
+   "title": "Klysta WPC Jali and Grill"
+  },
+  {
+   "id": "12t2U9Fowbr6Z7c4EY_DU340azTSmWyB_",
+   "driveName": "KLYSTA MDF-HDHMR Catalogue.2025 (5.5mm+).pdf",
+   "title": "Klysta MDF and HDHMR (5.5 mm and above)"
+  },
+  {
+   "id": "1kC6KY8rwh7_xMR-xAg6n9EkYjeVIP8dS",
+   "driveName": "Klysta particle board 4ft.pdf",
+   "title": "Klysta Particle Board 4 ft"
+  },
+  {
+   "id": "1po-pJhFYOiyKyQVv7tlVcVo5PcQQAfRd",
+   "driveName": "klysta 6 Feet particle 2025.pdf",
+   "title": "Klysta Particle Board 6 ft"
+  },
+  {
+   "id": "1A3owctkCXS0z2SzTlonrp_J6D1eon2PT",
+   "driveName": "Cross Bond MDF-HDHMR-PLPB-Shade-Card Apr-26.pdf",
+   "title": "CrossBond MDF, HDHMR and PLPB Shade Card"
+  },
+  {
+   "id": "1q9uexq8LEdZG9wghwZ0kL6mmshLWskSi",
+   "driveName": "Cross Bond Vanity-Shade MDF-HDHMR-Card 2025.pdf",
+   "title": "CrossBond Vanity MDF and HDHMR Shade Card"
+  },
+  {
+   "id": "14r-IyYghs4KQ1E65ybCRIy3nVHNEQDo2",
+   "driveName": "Cross Bond Crystal-UV-Coated-Panels-Shade-Card.pdf",
+   "title": "CrossBond Crystal UV Coated Panels Shade Card"
+  },
+  {
+   "id": "1BPiKpT9AN-9vhIPrOW12Yt5C59zB1VRn",
+   "driveName": "DORBY Promica Catalogue LR 1mm.pdf",
+   "title": "Dorby Promica 1 mm"
+  },
+  {
+   "id": "1zoO_yPjZ36CaldUL4m_JRDamfaULEIr7",
+   "driveName": "DORBY Promica Mystical Digital 1mm.pdf",
+   "title": "Dorby Promica Mystical Digital 1 mm"
+  },
+  {
+   "id": "1B66FNtcAkQH7XgWicBGmCDxTq8sabeXx",
+   "driveName": "Surface Matters 1mm.pdf",
+   "title": "Dorby Surface Matters 1 mm"
+  },
+  {
+   "id": "1pJ2oP42je5V-VUExOZhI93ThMsltldjU",
+   "driveName": "Klysta dressy Liner.pdf",
+   "title": "Klysta Dressy Liner"
+  },
+  {
+   "id": "1xI_0aF6MNAHCf16PQNoDQF-Ghwux0ngK",
+   "driveName": "KLYSTA- ASA-2026.pdf",
+   "title": "Klysta ASA / Thermo Laminates"
+  },
+  {
+   "id": "15r0jmn_e15u8eOmqS0SiRAXgvrPIpcDa",
+   "driveName": "Klysta Acrylic 1.5MM 2025.pdf",
+   "title": "Klysta Acrylic 1.5 mm"
+  },
+  {
+   "id": "1cQ780n1QczsiiFhQ6KDXVCdSuS4Q_2t6",
+   "driveName": "Flexibond Acrylic 1.5MM (1).pdf",
+   "title": "Flexibond Acrylic 1.5 mm"
+  },
+  {
+   "id": "15iywQxbF74O9qTUrEVYsDPEnd7KAYI8a",
+   "driveName": "pdf-Klysta-Louvers-(SELECT)14-Jan-2026-final-new.pdf",
+   "title": "Klysta Louvers Select"
+  },
+  {
+   "id": "16SL7D1N5spW61guHfhrRBzLPL4BgjeJo",
+   "driveName": "portfolio pdf.pdf",
+   "title": "Klysta Louvers Portfolio"
+  },
+  {
+   "id": "1Emn4WcrAHdk49ZUoQPC4h0ycMHOPFTaQ",
+   "driveName": "Klysta_Velour_8ftx2ft",
+   "title": "Klysta Velour Charcoal Panels 8 x 2 ft"
+  },
+  {
+   "id": "1mbc46ASpFt1V8i5Eu7QPqEbkmuBYZIUE",
+   "driveName": "pdf-Klysta Flutex Panels-2026.pdf",
+   "title": "Klysta Flutex Panels"
+  },
+  {
+   "id": "15OiyPmh4krwGUfAS1I0G3Wo9CcWMvuC5",
+   "driveName": "pdf-Klysta-Flex one-folder- 2 fold 04-may-2026- vol-1.pdf",
+   "title": "Klysta Flex One Flexible Panels 9.5 x 2 ft"
+  },
+  {
+   "id": "1tD3t2397Kel1xKwEIDyzOU1i17CCyCkb",
+   "driveName": "STROKE 9.5 X 1 FT Seamless fluted panels .pdf",
+   "title": "Stroke Seamless Fluted Panels 9.5 x 1 ft"
+  },
+  {
+   "id": "1OfNjv36Jn_H8L2d-B_oR-VYAC_4GCqUq",
+   "driveName": "Volume-1 & 2 Realply Natural Veneer Catalogue.pdf",
+   "title": "Realply Natural Veneer, Volumes 1 and 2"
+  },
+  {
+   "id": "1Si_7KSs4Fe-a1Njl6lKSKE3ykuwdf3nk",
+   "driveName": "Dyed Veneer E-box file (1).pdf",
+   "title": "Dyed Veneer"
+  },
+  {
+   "id": "1qQGjK1QkHgkLXejFaAlWj1X5FOEJ37t4",
+   "driveName": "Decoven Bellagio Collection_cmp.pdf",
+   "title": "Decoven Bellagio Collection"
+  },
+  {
+   "id": "10xeVnYkcF47xipg7G_YQFPYsEqAfXwf_",
+   "driveName": "DECOVEN FLUTED PANEL_ 2026-.pdf",
+   "title": "Decoven Fluted Panels"
+  },
+  {
+   "id": "1gURl6ygLYl07U_zLa49_8KI58rGsQdnu",
+   "driveName": "ARTE LEGNO 2025-2.pdf",
+   "title": "Arte Legno Veneer Panelling"
+  },
+  {
+   "id": "19J5Y5i0XusBkc6j_TUbFhMx_zJnC5fo-",
+   "driveName": "Klysta Stone Veneer Catalogue.pdf",
+   "title": "Klysta Stone Veneer"
+  },
+  {
+   "id": "1LVJv7hAobL3vzlyZv-Hc8OuqfmvSKRc3",
+   "driveName": "STONE-Veneer.pdf",
+   "title": "Stone Veneer"
+  },
+  {
+   "id": "1hRp-FhhH3GJGVapdIM8ncJ56LA2ig0JX",
+   "driveName": "Klysta PU Stone Panels Catalogue.pdf",
+   "title": "Klysta PU Stone Panels",
+   "section": "stone",
+   "folderHash": "259e0a49d82ac33efd696058a3b941ddb627fc5b237c98cad3300b45ea47624a"
+  },
+  {
+   "id": "1d8jXqxortCLF0Yt2wvzv_42F_WrMSCry",
+   "driveName": "Klysta Alabaster Master Catalogue.pdf",
+   "title": "Klysta Alabaster Master Catalogue"
+  },
+  {
+   "id": "1nK29RIOc1bcQYaLp2PvgfCu14NKjGkPl",
+   "driveName": "Klysta Elite Albaster 3mm",
+   "title": "Klysta Elite Alabaster 3 mm"
+  },
+  {
+   "id": "1vfpvOAFaMLMx22HGxGoo7RReAhsQkuy6",
+   "driveName": "ALABASTER BACKLIGHT PANELS ",
+   "title": "Alabaster Backlight Panels"
+  },
+  {
+   "id": "1j3B5AkXeNXWMemw26Exh6TYwmSV47Xxl",
+   "driveName": "BACKLIT PANELS (2).pdf",
+   "title": "Backlit Panels 8 x 2 ft"
+  },
+  {
+   "id": "1nu1ADjj9TAlv5Xhwgyh0EY2EVYwmNyw_",
+   "driveName": "Klysta backlit .pdf",
+   "title": "Klysta Backlit Panels 8 x 2 ft"
+  },
+  {
+   "id": "1_I2OXwSYkE_r9PiSza2gS8q2SFTav7us",
+   "driveName": "Polyacrylic panels.pdf",
+   "title": "Polyacrylic Panels"
+  }
+ ]
+}

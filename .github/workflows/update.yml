@@ -1,0 +1,66 @@
+name: Update catalogue page
+
+on:
+  schedule:
+    - cron: '17 * * * *' # every hour, at 17 minutes past
+  workflow_dispatch:
+    inputs:
+      allow_big_removal:
+        description: Allow a big removal (only if you really removed more than half the catalogues)
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Install the PDF reader
+        run: command -v pdftoppm || (sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils)
+      - uses: actions/configure-pages@v6
+        id: pages
+      - name: Check Google Drive and build the page
+        id: build
+        run: node src/update.mjs
+        env:
+          DRIVE_API_KEY: ${{ secrets.DRIVE_API_KEY }}
+          ROOT_FOLDER_ID: ${{ secrets.ROOT_FOLDER_ID }}
+          EXCLUDE_IDS: ${{ secrets.EXCLUDE_IDS }}
+          ALLOW_BIG_REMOVAL: ${{ inputs.allow_big_removal }}
+          SITE_URL: ${{ steps.pages.outputs.base_url }}/
+      - uses: actions/upload-pages-artifact@v5
+        if: steps.build.outputs.changed == 'true' || github.event_name != 'schedule'
+        with:
+          path: site
+      - uses: actions/deploy-pages@v5
+        id: deploy
+        if: steps.build.outputs.changed == 'true' || github.event_name != 'schedule'
+      # Saved only after the page is live, so a failed publish is tried again next hour.
+      - name: Remember the covers
+        run: |
+          git add data
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -qm 'Update catalogues'
+          git push -q

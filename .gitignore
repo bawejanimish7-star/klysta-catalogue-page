@@ -1,0 +1,10 @@
+node_modules/
+preview/
+site/
+HANDOVER.md
+seed.json
+design-reference.html
+.claude/
+.DS_Store
+.env*
+*.pdf

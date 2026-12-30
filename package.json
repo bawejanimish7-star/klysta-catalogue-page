@@ -1,0 +1,15 @@
+{
+  "name": "klysta-catalogues",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "update": "node src/update.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "sharp": "^0.35.6"
+  }
+}
